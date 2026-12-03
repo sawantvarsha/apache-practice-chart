@@ -1,0 +1,6 @@
+replicaCount: 2
+
+image:
+  repository: httpd
+  pullPolicy: IfNotPresent
+  tag: "2.4"
